@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ajay Swami (@Imajy)
 
-**Software Engineer | Mobile (Android / CMP) & Backend (Node.js / Ktor)**
+**Software Engineer | Mobile (Android / CMP) & Backend (Node.js | Java | Ktor)**
 
 - 💻 **What I do:** Build scalable, high-performance mobile and cross-platform apps using **Kotlin**, **Jetpack Compose**, and **Compose Multiplatform (CMP)**, paired with backends in **Node.js** and **Ktor**.
 - 🌱 **Currently exploring:** Advanced multiplatform architectures, real-time systems (**WebSockets** / **Socket.io**), and backend microservices.
